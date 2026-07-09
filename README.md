@@ -58,7 +58,7 @@ A web-based Train Ticket Reservation System developed using Java, JSP, Servlets,
 1. Clone the repository
 
 ```bash
-git clone https://github.com/SangamanathK/Train-Ticket-Reservation-System.git
+git clone https://github.com/SangamanathK/Train-Ticket-Reservation-System_.git
 ```
 
 2. Configure Oracle Database.
@@ -109,7 +109,7 @@ http://localhost:8081/TrainBook
 7.Ticket Booking Info
 <img width="1918" height="971" alt="Screenshot 2026-07-08 133937" src="https://github.com/user-attachments/assets/67fc4069-1d69-4354-968d-3fb082c402f1" />
 
-8.Payment GateWay
+8.Payment Gateway
 <img width="1918" height="966" alt="Screenshot 2026-07-08 134005" src="https://github.com/user-attachments/assets/483682fb-ba47-4ffb-8ac6-35759a36c9b0" />
 
 9.Add Trains
@@ -127,8 +127,6 @@ http://localhost:8081/TrainBook
 13.Fare Enquiry
 <img width="1000" height="562" alt="fareenquiry" src="https://github.com/user-attachments/assets/8b26c98c-dbba-425e-b29a-490a1b43af64" />
 
-14.Add Trains
-<img width="1000" height="562" alt="addtrains" src="https://github.com/user-attachments/assets/7104c64a-077e-4d77-9b59-7cf15e1526f0" />
 
 ## 👨‍💻 Developer
 
