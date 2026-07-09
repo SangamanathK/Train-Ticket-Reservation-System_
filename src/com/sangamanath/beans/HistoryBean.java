@@ -1,4 +1,4 @@
-package com.shashi.beans;
+package com.sangamanath.beans;
 
 public class HistoryBean extends BookingDetails {
 

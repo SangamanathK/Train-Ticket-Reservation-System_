@@ -1,4 +1,4 @@
-package com.shashi.constant;
+package com.sangamanath.constant;
 
 public enum UserRole {
 	ADMIN, CUSTOMER

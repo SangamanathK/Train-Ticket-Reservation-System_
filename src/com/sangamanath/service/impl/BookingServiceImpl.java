@@ -1,4 +1,4 @@
-package com.shashi.service.impl;
+package com.sangamanath.service.impl;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -8,11 +8,11 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
-import com.shashi.beans.HistoryBean;
-import com.shashi.beans.TrainException;
-import com.shashi.constant.ResponseCode;
-import com.shashi.service.BookingService;
-import com.shashi.utility.DBUtil;
+import com.sangamanath.beans.HistoryBean;
+import com.sangamanath.beans.TrainException;
+import com.sangamanath.constant.ResponseCode;
+import com.sangamanath.service.BookingService;
+import com.sangamanath.utility.DBUtil;
 
 //Service Implementaion class for booking details of the ticket
 //Creates the booking history and save to database

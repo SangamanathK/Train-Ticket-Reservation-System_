@@ -1,4 +1,4 @@
-package com.shashi.servlets;
+package com.sangamanath.servlets;
 
 import java.io.IOException;
 import java.io.PrintWriter;
@@ -10,9 +10,9 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
-import com.shashi.beans.UserBean;
-import com.shashi.constant.UserRole;
-import com.shashi.utility.TrainUtil;
+import com.sangamanath.beans.UserBean;
+import com.sangamanath.constant.UserRole;
+import com.sangamanath.utility.TrainUtil;
 
 @SuppressWarnings("serial")
 @WebServlet("/edituserprofile")

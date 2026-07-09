@@ -1,4 +1,4 @@
-package com.shashi.utility;
+package com.sangamanath.utility;
 
 import java.util.Arrays;
 import java.util.Optional;
@@ -8,12 +8,12 @@ import javax.servlet.http.Cookie;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
-import com.shashi.beans.TrainException;
-import com.shashi.beans.UserBean;
-import com.shashi.constant.ResponseCode;
-import com.shashi.constant.UserRole;
-import com.shashi.service.UserService;
-import com.shashi.service.impl.UserServiceImpl;
+import com.sangamanath.beans.TrainException;
+import com.sangamanath.beans.UserBean;
+import com.sangamanath.constant.ResponseCode;
+import com.sangamanath.constant.UserRole;
+import com.sangamanath.service.UserService;
+import com.sangamanath.service.impl.UserServiceImpl;
 
 public class TrainUtil {
 

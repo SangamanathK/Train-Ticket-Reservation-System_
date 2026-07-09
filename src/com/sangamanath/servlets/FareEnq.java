@@ -1,4 +1,4 @@
-package com.shashi.servlets;
+package com.sangamanath.servlets;
 
 import java.io.IOException;
 import java.io.PrintWriter;
@@ -11,12 +11,12 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
-import com.shashi.beans.TrainBean;
-import com.shashi.beans.TrainException;
-import com.shashi.constant.UserRole;
-import com.shashi.service.TrainService;
-import com.shashi.service.impl.TrainServiceImpl;
-import com.shashi.utility.TrainUtil;
+import com.sangamanath.beans.TrainBean;
+import com.sangamanath.beans.TrainException;
+import com.sangamanath.constant.UserRole;
+import com.sangamanath.service.TrainService;
+import com.sangamanath.service.impl.TrainServiceImpl;
+import com.sangamanath.utility.TrainUtil;
 
 @SuppressWarnings("serial")
 @WebServlet("/fareenq")

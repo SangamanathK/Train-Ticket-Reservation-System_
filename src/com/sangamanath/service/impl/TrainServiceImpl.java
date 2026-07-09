@@ -1,4 +1,4 @@
-package com.shashi.service.impl;
+package com.sangamanath.service.impl;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -7,11 +7,11 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 
-import com.shashi.beans.TrainBean;
-import com.shashi.beans.TrainException;
-import com.shashi.constant.ResponseCode;
-import com.shashi.service.TrainService;
-import com.shashi.utility.DBUtil;
+import com.sangamanath.beans.TrainBean;
+import com.sangamanath.beans.TrainException;
+import com.sangamanath.constant.ResponseCode;
+import com.sangamanath.service.TrainService;
+import com.sangamanath.utility.DBUtil;
 
 public class TrainServiceImpl implements TrainService {
 

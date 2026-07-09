@@ -1,9 +1,9 @@
-package com.shashi.service;
+package com.sangamanath.service;
 
 import java.util.List;
 
-import com.shashi.beans.UserBean;
-import com.shashi.beans.TrainException;
+import com.sangamanath.beans.TrainException;
+import com.sangamanath.beans.UserBean;
 
 public interface UserService {
 

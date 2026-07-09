@@ -1,4 +1,4 @@
-package com.shashi.service.impl;
+package com.sangamanath.service.impl;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -7,12 +7,12 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 
-import com.shashi.beans.TrainException;
-import com.shashi.beans.UserBean;
-import com.shashi.constant.ResponseCode;
-import com.shashi.constant.UserRole;
-import com.shashi.service.UserService;
-import com.shashi.utility.DBUtil;
+import com.sangamanath.beans.TrainException;
+import com.sangamanath.beans.UserBean;
+import com.sangamanath.constant.ResponseCode;
+import com.sangamanath.constant.UserRole;
+import com.sangamanath.service.UserService;
+import com.sangamanath.utility.DBUtil;
 
 public class UserServiceImpl implements UserService {
 
