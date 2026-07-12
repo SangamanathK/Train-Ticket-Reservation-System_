@@ -9,14 +9,15 @@
 			
 		}
 		.hd{
-			text-align: center;
-			padding:10px;
-			margin-left: 10%;
-			margin-right: 5%;
-			color:#cc0066;
-			font-weight: bold;
-			font-size:40px;
-		}
+            width: 100%;
+            text-align: center;
+            padding: 20px 0;
+            margin: 0;
+            color: #003366;
+            text-shadow: 2px 2px 5px white;
+            font-weight: bold;
+            font-size: 40px;
+         }
 		.main{
 			border:1px black solid;
 			background-color: #ffffcc;
@@ -81,7 +82,8 @@
 	.home{
 		border:1px black solid;
 		border-radius: 5px;
-		background-color:yellow;
+		background-color:#ffd633;
+        box-shadow: 2px 2px 5px gray;
 		margin-left: -10%;
 		/* width:200px; */
 		color:blue;
