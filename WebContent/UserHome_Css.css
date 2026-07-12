@@ -2,10 +2,14 @@
 			box-sizing: border-box;
 		}
 		body{
-			background-image: url(sandy.jpg);
+			background-image: url(train.jpg);
 			background-repeat: no-repeat;
-			margin-left: 10%;
-			margin-right: 10%;
+            background-size: cover;
+            background-position: center top;
+            background-attachment: fixed;
+            margin-left: 10%;
+            margin-right: 10%;
+            min-height: 100vh;
 			
 		}
 		.hd{
